@@ -26,7 +26,7 @@
   try { code = decodeURIComponent(raw); } catch (e) { code = raw; }
   code = code.trim();
   var valid = /^[0-9a-zA-Z]{1,8}$/.test(code);
-  var target = valid ? WEBAPP + '?c=' + code : '';
+  var target = valid ? WEBAPP + '?code=' + code : '';
   if (target) location.replace(target);
 </script>
 </head>
